@@ -1,17 +1,13 @@
-aria2 1.37.0 Windows x64, official unmodified binary
+aria2 1.37.0, TwiGrabber Windows x64 build
 Copyright (C) 2006, 2019 Tatsuhiro Tsujikawa
 
 License: GNU General Public License, version 2 or later.
-See COPYING, AUTHORS, and LICENSE.OpenSSL from the upstream Windows archive.
-
-Windows build:
-https://github.com/aria2/aria2/releases/download/release-1.37.0/aria2-1.37.0-win-64bit-build1.zip
+See COPYING, AUTHORS, and COPYING.wslay from the upstream source distribution.
 
 Upstream source distribution:
 https://github.com/aria2/aria2/releases/download/release-1.37.0/aria2-1.37.0.tar.xz
 
-Windows build recipe and dependency versions:
-https://github.com/aria2/aria2/blob/release-1.37.0/Dockerfile.mingw
-
-When redistributing a bundle, make complete corresponding source for the
-bundled build available with the binary as required by COPYING.
+The build uses Windows TLS and retains JSON-RPC over WebSocket. Expat, XML-RPC,
+Metalink, BitTorrent and external SSH libraries are excluded at build time.
+TwiGrabber's matching sources ZIP includes the source and Windows build recipe.
+https://github.com/aug5th117/TwiGrabber/releases

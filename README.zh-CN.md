@@ -68,7 +68,7 @@ dev.cmd
 pnpm.cmd tauri build --no-bundle
 ```
 
-如果 FFmpeg 下载失败或超时，可以重试构建，或者从 [FFmpeg 固定版本的发布页](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49) 下载 `ffmpeg-n9.1-34-g0cad0744d7-win64-lgpl-9.1.zip`。把 ZIP 放到项目根目录下的 `target/ffmpeg/`，再运行构建。脚本会在解压前校验 ZIP 的 SHA-256。
+如果随包程序的构建材料下载失败或超时，可以重试构建，或从 [Releases 发布页](https://github.com/aug5th117/TwiGrabber/releases) 下载同版本的 `-sources.zip`。将完整 ZIP 放到项目根目录下的 `target/sidecars/`，再运行构建。脚本会校验每个可执行文件和许可文件的 SHA-256。
 
 从构建输出目录复制以下文件到一个空文件夹，再压缩这个文件夹。默认输出目录是 `src-tauri/target/release/`。设置了 `CARGO_TARGET_DIR` 时，以终端输出的可执行文件路径为准。
 
@@ -88,11 +88,11 @@ TwiGrabber/
 
 TwiGrabber 基于 MiningCattiva 的 x-spider v2.2.2，衍生自提交 `f880740439fcd215248854cddb185583c543b35b`。2026 年 12 月的修改包括迁移到 Tauri 2，以及扫描、下载历史和便携存储的调整。项目使用 GPL-3.0-only，原项目版权声明和许可全文见 [LICENSE](LICENSE)。 [上游 v2.2.2](https://github.com/MiningCattiva/x-spider/releases/tag/v2.2.2)
 
-- aria2 使用官方 `1.37.0` Windows x64 构建。便携包保留上游许可文件。 [aria2 发行文件和源码](https://github.com/aria2/aria2/releases/tag/release-1.37.0) · [aria2 声明](docs/aria2-notice.txt)
-- FFmpeg 使用 FFmpeg-Builds 的 `n9.1-34-g0cad0744d7` Windows x64 LGPL v3 构建。 [构建发行页](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49) · [FFmpeg 声明](docs/ffmpeg-notice.txt)
+- TwiGrabber 为 Windows x64 构建 aria2 `1.37.0`，使用 Windows TLS 和基于 WebSocket 的 JSON-RPC。 [aria2 源码](https://github.com/aria2/aria2/releases/tag/release-1.37.0) · [aria2 声明](docs/aria2-notice.txt)
+- TwiGrabber 从修订 `0cad0744d7` 构建 LGPL v3 或后续版本许可的 FFmpeg，用于本地 MP4 转 GIF。 [FFmpeg 源码](https://github.com/FFmpeg/FFmpeg/tree/0cad0744d7) · [FFmpeg 声明](docs/ffmpeg-notice.txt)
 - 应用图标使用经调整的 Twitter 鸟图形。 [图标许可](docs/twitter-bird-license.txt)
 
-公开分发程序包前，请按照随包许可提供对应构建所需的完整源码和声明。 [aria2 许可](https://github.com/aria2/aria2/blob/release-1.37.0/COPYING) · [FFmpeg 许可](https://ffmpeg.org/legal.html)
+[Releases 发布页](https://github.com/aug5th117/TwiGrabber/releases) 提供同版本的 `-sources.zip`，内含应用源码、随包程序的对应源码和构建脚本，以及依赖材料。许可与版权声明随便携 ZIP 放在 `licenses/`。 [aria2 许可](https://github.com/aria2/aria2/blob/release-1.37.0/COPYING) · [FFmpeg 许可](https://ffmpeg.org/legal.html)
 
 ## 开发文档
 

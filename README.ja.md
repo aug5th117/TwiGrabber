@@ -68,7 +68,7 @@ dev.cmd
 pnpm.cmd tauri build --no-bundle
 ```
 
-FFmpeg のダウンロードが失敗またはタイムアウトした場合は、ビルドを再実行するか、[固定バージョンの FFmpeg リリースページ](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49)から `ffmpeg-n9.1-34-g0cad0744d7-win64-lgpl-9.1.zip` をダウンロードします。ZIP をプロジェクト直下の `target/ffmpeg/` に置き、再度ビルドしてください。スクリプトが展開前に ZIP の SHA-256 を検証します。
+同梱プログラム用のビルド資料のダウンロードが失敗またはタイムアウトした場合は、ビルドを再実行するか、[Releases](https://github.com/aug5th117/TwiGrabber/releases) から同じバージョンの `-sources.zip` をダウンロードしてください。ZIP を展開せずにプロジェクト直下の `target/sidecars/` に置き、ビルドを再実行します。スクリプトは各実行ファイルとライセンスファイルの SHA-256 を検証します。
 
 ビルド出力から次のファイルを空の `TwiGrabber` フォルダーにコピーし、そのフォルダーを ZIP に圧縮します。既定の出力先は `src-tauri/target/release/` です。`CARGO_TARGET_DIR` を設定している場合は、ビルド時に表示された実行ファイルのパスを確認してください。
 
@@ -88,11 +88,11 @@ TwiGrabber/
 
 TwiGrabber は MiningCattiva の x-spider v2.2.2（コミット `f880740439fcd215248854cddb185583c543b35b`）をベースにしています。2026 年 12 月の変更には、Tauri 2 への移行、スキャン、ダウンロード履歴、ポータブル版のデータ保存に関する更新が含まれます。プロジェクトのライセンスは GPL-3.0-only です。[プロジェクトのライセンスと上流の著作権表示](LICENSE) · [上流の v2.2.2](https://github.com/MiningCattiva/x-spider/releases/tag/v2.2.2)
 
-- aria2 は公式の Windows x64 ビルド `1.37.0` を使用します。ポータブル版には上流のライセンスファイルが含まれます。[aria2 のリリースとソースコード](https://github.com/aria2/aria2/releases/tag/release-1.37.0) · [aria2 のライセンス表示](docs/aria2-notice.txt)
-- FFmpeg は FFmpeg-Builds の Windows x64 向け LGPL v3 ビルド `n9.1-34-g0cad0744d7` を使用します。[ビルドのリリース](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49) · [FFmpeg のライセンス表示](docs/ffmpeg-notice.txt)
+- TwiGrabber は aria2 `1.37.0` を Windows x64 用にビルドし、Windows TLS と WebSocket 経由の JSON-RPC を使用します。[aria2 のソースコード](https://github.com/aria2/aria2/releases/tag/release-1.37.0) · [aria2 のライセンス表示](docs/aria2-notice.txt)
+- TwiGrabber はローカルの MP4 を GIF に変換するため、リビジョン `0cad0744d7` から LGPL v3 以降の条件で FFmpeg をビルドします。[FFmpeg のソースコード](https://github.com/FFmpeg/FFmpeg/tree/0cad0744d7) · [FFmpeg のライセンス表示](docs/ffmpeg-notice.txt)
 - アプリアイコンには Twitter の鳥の図案を加工して使用しています。[アイコンのライセンス](docs/twitter-bird-license.txt)
 
-パッケージを公開配布する前に、同梱ライセンスが求める対応ソースコードとライセンス表示を用意してください。[aria2 のライセンス](https://github.com/aria2/aria2/blob/release-1.37.0/COPYING) · [FFmpeg のライセンス情報](https://ffmpeg.org/legal.html)
+[Releases](https://github.com/aug5th117/TwiGrabber/releases) の同じバージョンの `-sources.zip` には、アプリと同梱プログラムの対応ソースコード、ビルド手順、依存パッケージの資料が含まれます。ポータブル ZIP の `licenses/` にライセンスと著作権表示を収録しています。[aria2 のライセンス](https://github.com/aria2/aria2/blob/release-1.37.0/COPYING) · [FFmpeg のライセンス情報](https://ffmpeg.org/legal.html)
 
 ## 開発者向けドキュメント
 

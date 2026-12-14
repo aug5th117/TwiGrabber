@@ -1,5 +1,8 @@
 TwiGrabber uses FFmpeg (https://ffmpeg.org/) as a separate executable for GIF conversion.
-Build: ffmpeg-n9.1-34-g0cad0744d7-win64-lgpl-9.1, FFmpeg-Builds Windows x64, LGPL version 3.
-Build release: https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49
+Build: n9.1-34-g0cad0744d7-twigrabber, Windows x64, LGPL version 3 or later.
 FFmpeg source revision: https://github.com/FFmpeg/FFmpeg/tree/0cad0744d7
-The build's license text is included as FFmpeg-LICENSE.txt. Run ffmpeg.exe -buildconf for its build configuration.
+The build uses FFmpeg's own codecs and filters for local MP4-to-GIF conversion.
+The LGPL and accompanying GPL texts are included in FFmpeg-LICENSE.txt.
+Run ffmpeg.exe -buildconf for the build configuration.
+TwiGrabber's matching sources ZIP includes the exact FFmpeg source and build recipe.
+https://github.com/aug5th117/TwiGrabber/releases

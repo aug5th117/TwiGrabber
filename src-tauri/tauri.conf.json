@@ -41,7 +41,7 @@
       "../LICENSE": "licenses/TwiGrabber-LICENSE.txt",
       "binaries/aria2-licenses/COPYING": "licenses/aria2/COPYING",
       "binaries/aria2-licenses/AUTHORS": "licenses/aria2/AUTHORS",
-      "binaries/aria2-licenses/LICENSE.OpenSSL": "licenses/aria2/LICENSE.OpenSSL",
+      "binaries/aria2-licenses/COPYING.wslay": "licenses/aria2/COPYING.wslay",
       "../docs/aria2-notice.txt": "licenses/aria2/NOTICE.txt",
       "binaries/ffmpeg-LICENSE.txt": "licenses/FFmpeg-LICENSE.txt",
       "../docs/ffmpeg-notice.txt": "licenses/FFmpeg-NOTICE.txt",

@@ -68,7 +68,7 @@ After installing the dependencies, open **x64 Native Tools Command Prompt for VS
 pnpm.cmd tauri build --no-bundle
 ```
 
-If the FFmpeg download fails or times out, retry the build or download `ffmpeg-n9.1-34-g0cad0744d7-win64-lgpl-9.1.zip` from the [pinned FFmpeg release](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49). Place the ZIP in `target/ffmpeg/` under the project root and rerun the build. The script verifies the ZIP's SHA-256 before extracting it.
+If downloading the build inputs fails or times out, retry the build or download the matching `-sources.zip` from [Releases](https://github.com/aug5th117/TwiGrabber/releases). Place the intact ZIP in `target/sidecars/` under the project root and rerun the build. The script checks each bundled executable and license against its pinned SHA-256 before installing it.
 
 Copy the following files from the build output into an empty `TwiGrabber` folder, then zip that folder. The default build output is `src-tauri/target/release/`. If you set `CARGO_TARGET_DIR`, use the executable path printed by the build command.
 
@@ -88,11 +88,11 @@ To check a first-time build, repeat the install and build steps in a fresh clone
 
 TwiGrabber is based on MiningCattiva's x-spider v2.2.2 at commit `f880740439fcd215248854cddb185583c543b35b`. Changes made in December 2026 include the migration to Tauri 2 and updates to scanning, download history, and portable storage. The project is licensed under GPL-3.0-only. [Project license and upstream copyright](LICENSE) · [Upstream v2.2.2](https://github.com/MiningCattiva/x-spider/releases/tag/v2.2.2)
 
-- aria2 uses the official `1.37.0` Windows x64 build. The portable package includes the upstream license files. [aria2 release and source](https://github.com/aria2/aria2/releases/tag/release-1.37.0) · [aria2 notice](docs/aria2-notice.txt)
-- FFmpeg uses the `n9.1-34-g0cad0744d7` Windows x64 LGPL v3 build from FFmpeg-Builds. [Build release](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49) · [FFmpeg notice](docs/ffmpeg-notice.txt)
+- TwiGrabber builds aria2 `1.37.0` for Windows x64 with Windows TLS and JSON-RPC over WebSocket. [aria2 source](https://github.com/aria2/aria2/releases/tag/release-1.37.0) · [aria2 notice](docs/aria2-notice.txt)
+- TwiGrabber builds FFmpeg from revision `0cad0744d7` under LGPL v3 or later for local MP4-to-GIF conversion. [FFmpeg source](https://github.com/FFmpeg/FFmpeg/tree/0cad0744d7) · [FFmpeg notice](docs/ffmpeg-notice.txt)
 - The app icon adapts the Twitter bird artwork. [Icon license](docs/twitter-bird-license.txt)
 
-Before publicly distributing the package, provide the corresponding source code and notices required by the bundled licenses. [aria2 license](https://github.com/aria2/aria2/blob/release-1.37.0/COPYING) · [FFmpeg licensing](https://ffmpeg.org/legal.html)
+The matching `-sources.zip` on [Releases](https://github.com/aug5th117/TwiGrabber/releases) contains the application source, sidecar source and build recipe, and dependency materials. The portable ZIP includes the notices under `licenses/`. [aria2 license](https://github.com/aria2/aria2/blob/release-1.37.0/COPYING) · [FFmpeg licensing](https://ffmpeg.org/legal.html)
 
 ## Developer documentation
 

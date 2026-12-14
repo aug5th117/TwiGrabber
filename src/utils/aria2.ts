@@ -67,8 +67,6 @@ class Aria2 {
       '--https-proxy=',
       '--ftp-proxy=',
       '--no-proxy=',
-      '--enable-dht=false',
-      '--enable-dht6=false',
       '--enable-rpc',
       '--rpc-secret',
       this.#secret,

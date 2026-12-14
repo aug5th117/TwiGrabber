@@ -1,0 +1,36 @@
+{
+  "aria2": [
+    {
+      "file": "aria2c.exe",
+      "destination": "aria2c-x86_64-pc-windows-msvc.exe",
+      "sha256": "B12660786AC4659A8A22B28F601A064B34B1EFAED21D1C0AB2C7F1E9CCD4ECC2"
+    },
+    {
+      "file": "COPYING",
+      "destination": "aria2-licenses/COPYING",
+      "sha256": "8177F97513213526DF2CF6184D8FF986C675AFB514D4E68A404010521B880643"
+    },
+    {
+      "file": "AUTHORS",
+      "destination": "aria2-licenses/AUTHORS",
+      "sha256": "674F3D71BEAED6015A9FC189FB28835E3BC538AA30DD5C9B4C7EFFD7024250C1"
+    },
+    {
+      "file": "COPYING.wslay",
+      "destination": "aria2-licenses/COPYING.wslay",
+      "sha256": "0E602A00DB6CE15C1311A180B13563AA638918A77F813B24CD78C9FE5CAB63D0"
+    }
+  ],
+  "ffmpeg": [
+    {
+      "file": "ffmpeg.exe",
+      "destination": "ffmpeg-x86_64-pc-windows-msvc.exe",
+      "sha256": "C49D843AB4CD3A320BC917124E07B5AF0B16A66996B7C953B6DF20E80936DEB0"
+    },
+    {
+      "file": "FFmpeg-LICENSE.txt",
+      "destination": "ffmpeg-LICENSE.txt",
+      "sha256": "61224346E5BE8442907B7E52BB4FC2AA3DCCF9CDAB4C5BCB2F130356753B204B"
+    }
+  ]
+}
