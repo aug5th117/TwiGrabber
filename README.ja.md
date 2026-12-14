@@ -14,7 +14,7 @@ Windows 11 x64 で、ユーザーのタイムライン、ブックマーク、�
 
 ## クイックスタート
 
-1. ポータブル版の ZIP を書き込み可能な新しいフォルダーに展開し、`TwiGrabber.exe` を起動します。実行には Windows にインストールされた WebView2 Runtime が必要です。ZIP を自分で作成する場合は、[ソースからポータブル版をビルドする](#ソースからポータブル版をビルドする)を参照してください。
+1. [Releases](https://github.com/aug5th117/TwiGrabber/releases) から、ファイル名が `-portable.zip` で終わる Windows x64 版をダウンロードします。書き込み可能な新しいフォルダーに展開し、`TwiGrabber.exe` をダブルクリックします。ポータブル版には aria2 と FFmpeg が同梱され、Windows 11 に含まれる WebView2 Runtime を使用します。GitHub の **Source code (zip)** は[ソースからビルドする](#ソースからポータブル版をビルドする)ためのファイルです。
 2. 初回起動時の表示言語は英語です。**Settings → Language** で日本語または簡体字中国語に切り替えられます。
 3. サイドバーで「Cookie をインポート」を選び、自分の X セッションの `auth_token` と `ct0` を入力して「ログインを確認」を選びます。新しく展開したフォルダーでは未ログインの状態から始まります。
 4. ファイルは `TwiGrabber.exe` と同じ場所にある `downloads` フォルダーに保存されます。初回起動時はプロキシとシステムプロキシの両方がオフで、手動入力欄は空です。必要に応じて「設定 → プロキシ」で設定してください。
@@ -49,20 +49,26 @@ Windows 11 x64 で、ユーザーのタイムライン、ブックマーク、�
 
 Windows 11 x64、Node.js 22.13 以降、pnpm 11.25.0、Rust 1.94 以降（x64 MSVC ツールチェーン）、Visual Studio C++ Build Tools、Windows SDK、WebView2 Runtime が必要です。
 
-プロジェクトのフォルダーでコマンドプロンプトを開き、以下を実行します。`dev.cmd` は Visual Studio C++ Build Tools を探し、必要に応じて Codex に付属する pnpm を使用します。
+ソースを変更する場合は、コマンドプロンプトでリポジトリをクローンし、ロックファイルに従って依存パッケージをインストールします。ソース ZIP をダウンロードした場合は、展開先のフォルダーで `pnpm.cmd install --frozen-lockfile` から実行してください。Git のメタデータがあるフォルダーでは、依存パッケージのインストール時に Git フックが設定されます。
 
 ```cmd
+git clone https://github.com/aug5th117/TwiGrabber.git
+cd TwiGrabber
 pnpm.cmd install --frozen-lockfile
 dev.cmd
 ```
 
-デスクトップ版の起動時やビルド時には、バージョンを固定した aria2 と FFmpeg を準備し、SHA-256 ハッシュを検証します。準備スクリプトの初回実行には GitHub への接続が必要です。フロントエンドだけをビルドするには `pnpm.cmd run build` を実行してください。
+`dev.cmd` は Visual Studio C++ Build Tools を探し、必要に応じて Codex に付属する pnpm を使用します。デスクトップ版の起動時やビルド時には、バージョンを固定した aria2 と FFmpeg を準備し、SHA-256 ハッシュを検証します。準備スクリプトの初回実行には GitHub への接続が必要です。フロントエンドだけをビルドするには `pnpm.cmd run build` を実行してください。
 
 ### ソースからポータブル版をビルドする
+
+依存パッケージのインストール後、**x64 Native Tools Command Prompt for VS** を開き、プロジェクトのフォルダーに移動します。
 
 ```cmd
 pnpm.cmd tauri build --no-bundle
 ```
+
+FFmpeg のダウンロードが失敗またはタイムアウトした場合は、ビルドを再実行するか、[固定バージョンの FFmpeg リリースページ](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49)から `ffmpeg-n9.1-34-g0cad0744d7-win64-lgpl-9.1.zip` をダウンロードします。ZIP をプロジェクト直下の `target/ffmpeg/` に置き、再度ビルドしてください。スクリプトが展開前に ZIP の SHA-256 を検証します。
 
 ビルド出力から次のファイルを空の `TwiGrabber` フォルダーにコピーし、そのフォルダーを ZIP に圧縮します。既定の出力先は `src-tauri/target/release/` です。`CARGO_TARGET_DIR` を設定している場合は、ビルド時に表示された実行ファイルのパスを確認してください。
 
@@ -75,6 +81,8 @@ TwiGrabber/
 ```
 
 `data/` と `downloads/` は必要に応じてアプリが作成します。ソースリポジトリではロックファイルと準備スクリプトでビルドを再現できます。ポータブル ZIP とダウンロードされたサードパーティーの実行ファイルは、ローカルのビルド成果物です。
+
+初回ビルドを確認するには、新しくクローンしたフォルダー、またはソース ZIP を展開した直後のフォルダーで、依存パッケージのインストールとビルドを行います。作成したポータブル ZIP を別の空のフォルダーに展開し、そこから `TwiGrabber.exe` を起動してください。
 
 ## ソースコードとライセンス
 

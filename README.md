@@ -14,7 +14,7 @@ On Windows 11 x64, scan author timelines, bookmarks, or likes, then filter resul
 
 ## Quick start
 
-1. Extract the portable ZIP into a new writable folder and run `TwiGrabber.exe`. The app uses the WebView2 Runtime installed on Windows. To make your own ZIP, see [Build the portable app from source](#build-the-portable-app-from-source).
+1. From [Releases](https://github.com/aug5th117/TwiGrabber/releases), download the Windows x64 asset ending in `-portable.zip`. Extract it into a new writable folder and double-click `TwiGrabber.exe`. The ZIP includes aria2 and FFmpeg and uses the WebView2 Runtime included with Windows 11. GitHub's **Source code (zip)** contains the files used to [build the app from source](#build-the-portable-app-from-source).
 2. The interface starts in English. Choose **Settings → Language** to switch to Simplified Chinese or Japanese.
 3. In the sidebar, select **Import cookies**, enter `auth_token` and `ct0` from your own X session, and select **Verify sign-in**. Each new portable folder starts signed out.
 4. Files are saved under `downloads` next to `TwiGrabber.exe`. On first launch, both proxy switches are off and the manual address is blank. Configure a proxy under **Settings → Proxy** if needed.
@@ -49,20 +49,26 @@ Share the original portable ZIP or a freshly extracted copy. A folder that has a
 
 You need Windows 11 x64, Node.js 22.13 or later, pnpm 11.25.0, Rust 1.94 or later with the x64 MSVC toolchain, Visual Studio C++ Build Tools, the Windows SDK, and the WebView2 Runtime.
 
-Open Command Prompt in the project directory and run these commands. `dev.cmd` looks for Visual Studio C++ Build Tools and can use the pnpm bundled with Codex if needed.
+To work on the code, clone the repository in Command Prompt and install the locked dependencies. If you downloaded a source archive, open the extracted folder and start with `pnpm.cmd install --frozen-lockfile`. The install step sets up Git hooks when the folder has Git metadata.
 
 ```cmd
+git clone https://github.com/aug5th117/TwiGrabber.git
+cd TwiGrabber
 pnpm.cmd install --frozen-lockfile
 dev.cmd
 ```
 
-Starting or building the desktop app prepares pinned builds of aria2 and FFmpeg and verifies their SHA-256 hashes. The first run of these preparation scripts needs access to GitHub. To build the frontend by itself, run `pnpm.cmd run build`.
+`dev.cmd` looks for Visual Studio C++ Build Tools and can use the pnpm bundled with Codex if needed. Starting or building the desktop app prepares pinned builds of aria2 and FFmpeg and verifies their SHA-256 hashes. The first run of these preparation scripts needs access to GitHub. To build the frontend by itself, run `pnpm.cmd run build`.
 
 ### Build the portable app from source
+
+After installing the dependencies, open **x64 Native Tools Command Prompt for VS** in the project directory.
 
 ```cmd
 pnpm.cmd tauri build --no-bundle
 ```
+
+If the FFmpeg download fails or times out, retry the build or download `ffmpeg-n9.1-34-g0cad0744d7-win64-lgpl-9.1.zip` from the [pinned FFmpeg release](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49). Place the ZIP in `target/ffmpeg/` under the project root and rerun the build. The script verifies the ZIP's SHA-256 before extracting it.
 
 Copy the following files from the build output into an empty `TwiGrabber` folder, then zip that folder. The default build output is `src-tauri/target/release/`. If you set `CARGO_TARGET_DIR`, use the executable path printed by the build command.
 
@@ -75,6 +81,8 @@ TwiGrabber/
 ```
 
 The app creates `data/` and `downloads/` as needed. The source repository uses lockfiles and preparation scripts to reproduce builds. The portable ZIP and downloaded third-party binaries are local build artifacts.
+
+To check a first-time build, repeat the install and build steps in a fresh clone or freshly extracted source archive. Extract the resulting portable ZIP into a separate folder and launch `TwiGrabber.exe` from there.
 
 ## Source and licenses
 

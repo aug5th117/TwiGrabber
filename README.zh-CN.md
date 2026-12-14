@@ -14,7 +14,7 @@
 
 ## 快速开始
 
-1. 将便携 ZIP 解压到一个可写的新目录，打开其中的 `TwiGrabber.exe`。运行需要 Windows 已安装的 WebView2 Runtime。自己制作 ZIP 时，参照[从源码构建便携版](#从源码构建便携版)。
+1. 打开 [Releases 发布页](https://github.com/aug5th117/TwiGrabber/releases)，下载文件名以 `-portable.zip` 结尾的 Windows x64 便携包。解压到一个可写的新目录，双击 `TwiGrabber.exe`。便携包自带 aria2 和 FFmpeg，并使用 Windows 11 自带的 WebView2 Runtime。GitHub 自动列出的 **Source code (zip)** 用于[从源码构建](#从源码构建便携版)。
 2. 界面默认使用英语。在「Settings → Language」可以切换为简体中文或日语。
 3. 在侧栏选择「导入 Cookie」，填入本人 X 会话的 `auth_token` 和 `ct0`，再点「验证登录」。每个新解压目录首次使用时都从未登录开始。
 4. 下载根目录为 `TwiGrabber.exe` 旁的 `downloads`。首次启动时，代理和系统代理均关闭，手动地址留空。需要代理时，在「设置 → 代理」配置。
@@ -49,20 +49,26 @@
 
 需要 Windows 11 x64、Node.js 22.13 或更高版本、pnpm 11.25.0、Rust 1.94 或更高版本（x64 MSVC）、Visual Studio C++ Build Tools、Windows SDK 和 WebView2 Runtime。
 
-在项目目录打开命令提示符，运行以下命令。`dev.cmd` 会查找 Visual Studio C++ Build Tools，并在需要时查找 Codex 自带的 pnpm。
+要修改源码，请在命令提示符中克隆仓库并安装锁定的依赖。如果已经下载源码 ZIP，在解压后的项目目录里从 `pnpm.cmd install --frozen-lockfile` 开始执行即可。安装依赖时，有 Git 元数据的目录会自动设置提交前检查。
 
 ```cmd
+git clone https://github.com/aug5th117/TwiGrabber.git
+cd TwiGrabber
 pnpm.cmd install --frozen-lockfile
 dev.cmd
 ```
 
-启动或构建桌面版时会准备固定版本的 aria2 和 FFmpeg，并校验 SHA-256。首次准备需要访问 GitHub。可以运行 `pnpm.cmd run build` 单独构建前端。
+`dev.cmd` 会查找 Visual Studio C++ Build Tools，并在需要时查找 Codex 自带的 pnpm。启动或构建桌面版时会准备固定版本的 aria2 和 FFmpeg，并校验 SHA-256。首次准备需要访问 GitHub。可以运行 `pnpm.cmd run build` 单独构建前端。
 
 ### 从源码构建便携版
+
+安装依赖后，打开 **x64 Native Tools Command Prompt for VS**，进入项目目录。
 
 ```cmd
 pnpm.cmd tauri build --no-bundle
 ```
+
+如果 FFmpeg 下载失败或超时，可以重试构建，或者从 [FFmpeg 固定版本的发布页](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-12-12-49) 下载 `ffmpeg-n9.1-34-g0cad0744d7-win64-lgpl-9.1.zip`。把 ZIP 放到项目根目录下的 `target/ffmpeg/`，再运行构建。脚本会在解压前校验 ZIP 的 SHA-256。
 
 从构建输出目录复制以下文件到一个空文件夹，再压缩这个文件夹。默认输出目录是 `src-tauri/target/release/`。设置了 `CARGO_TARGET_DIR` 时，以终端输出的可执行文件路径为准。
 
@@ -75,6 +81,8 @@ TwiGrabber/
 ```
 
 `data/` 和 `downloads/` 由应用按需创建。源码仓库使用锁文件和准备脚本复现构建，便携 ZIP 和自动下载的第三方二进制属于本地构建产物。
+
+要复验首次构建，请在全新克隆或刚解压的源码目录里重复安装依赖和构建步骤。将生成的便携 ZIP 解压到另一个空目录，再从那里启动 `TwiGrabber.exe`。
 
 ## 源码来源与许可
 

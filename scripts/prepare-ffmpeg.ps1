@@ -36,12 +36,13 @@ try {
     if (!(Test-Path -LiteralPath $archive -PathType Leaf) -or
         (Get-Sha256 $archive) -ne $archiveHash) {
         $archive = $download
-        $asset = 'https://api.github.com/repos/FFmpeg-Builds/FFmpeg-Builds/releases/assets/870092792'
+        $asset = "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-12-12-49/$version.zip"
         Write-Host "Downloading $version..."
-        curl.exe --fail --location --silent --show-error --retry 2 --connect-timeout 20 `
-            --header 'Accept: application/octet-stream' --output $archive `
-            ("${asset}?download=" + [DateTimeOffset]::UtcNow.ToUnixTimeSeconds())
-        if ($LASTEXITCODE -ne 0) { throw "FFmpeg download failed (curl $LASTEXITCODE)." }
+        curl.exe --fail --location --silent --show-error --connect-timeout 20 --max-time 300 `
+            --speed-limit 1024 --speed-time 45 --output $archive $asset
+        if ($LASTEXITCODE -ne 0) {
+            throw "FFmpeg download failed (curl $LASTEXITCODE). Retry the build, or download $asset and save it as target/ffmpeg/$version.zip. The build verifies the archive's SHA-256."
+        }
         if ((Get-Sha256 $archive) -ne $archiveHash) {
             throw 'The FFmpeg archive SHA-256 does not match the pinned release.'
         }
