@@ -1,0 +1,51 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Desktop APIs used by the main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "clipboard-manager:allow-write-text",
+    "dialog:allow-message",
+    "fs:allow-exists",
+    "fs:allow-read-text-file",
+    "fs:allow-remove",
+    "fs:allow-write-text-file",
+    {
+      "identifier": "fs:scope",
+      "allow": [
+        { "path": "$APPDATA/app-state.json" },
+        { "path": "$APPDATA/settings.json" }
+      ]
+    },
+    "notification:default",
+    "opener:allow-open-url",
+    "opener:allow-default-urls",
+    {
+      "identifier": "shell:allow-spawn",
+      "allow": [
+        {
+          "name": "binaries/aria2c",
+          "sidecar": true,
+          "args": [
+            "--no-conf=true",
+            "--no-netrc=true",
+            "--all-proxy=",
+            "--http-proxy=",
+            "--https-proxy=",
+            "--ftp-proxy=",
+            "--no-proxy=",
+            "--enable-dht=false",
+            "--enable-dht6=false",
+            "--enable-rpc",
+            "--rpc-secret",
+            { "validator": "^[0-9a-fA-F-]{36}$" },
+            "--rpc-listen-port",
+            { "validator": "^[0-9]{1,5}$" }
+          ]
+        }
+      ]
+    },
+    "shell:allow-kill"
+  ]
+}

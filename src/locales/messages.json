@@ -1,0 +1,813 @@
+{
+  "保存路径": ["Save location", "保存先"],
+  "文件统一保存到 TwiGrabber 文件夹内的 downloads 目录。": [
+    "Files are saved in the downloads folder inside TwiGrabber.",
+    "ファイルは TwiGrabber 内の downloads フォルダーに保存されます。"
+  ],
+  "文件夹模板": ["Folder template", "フォルダーテンプレート"],
+  "生成一级子文件夹。留空时直接保存到 downloads，文件名和文件夹名中的 Windows 非法字符会自动替换。": [
+    "Creates one subfolder. Leave blank to save directly to downloads. Characters disallowed by Windows are replaced automatically.",
+    "サブフォルダーを1階層作成します。空欄の場合は downloads に直接保存します。Windows で使えない文字は自動的に置き換えられます。"
+  ],
+  "文件名模板": ["Filename template", "ファイル名テンプレート"],
+  "文件名不能为纯空格！": [
+    "The filename cannot consist only of spaces.",
+    "ファイル名を空白だけにはできません。"
+  ],
+  "请填写保存文件名模板": [
+    "Enter a filename template.",
+    "ファイル名テンプレートを入力してください。"
+  ],
+  "将 X 动图转换为 GIF": [
+    "Convert X animations to GIF",
+    "X のアニメーションを GIF に変換"
+  ],
+  "关闭时直接保存原 MP4。转换失败时也会保留原 MP4，并在下载管理中提示。": [
+    "When off, the original MP4 is saved. If conversion fails, the original MP4 is kept and a notice appears in Download Manager.",
+    "オフの場合は元の MP4 を保存します。変換に失敗した場合も元の MP4 を保存し、ダウンロード管理に通知を表示します。"
+  ],
+  "跳过同名文件": ["Skip files with the same name", "同名ファイルをスキップ"],
+  "开启时跳过下载前已存在的同名文件。关闭时保留已有文件，并为新文件添加序号。": [
+    "When on, existing filenames are skipped. When off, new files get a numeric suffix.",
+    "オンの場合は同名の既存ファイルをスキップします。オフの場合は新しいファイルに連番を付けます。"
+  ],
+  "下载": ["Downloads", "ダウンロード"],
+  "启用代理": ["Enable proxy", "プロキシを有効にする"],
+  "使用系统代理": ["Use system proxy", "システムプロキシを使用"],
+  "自动使用系统代理，如果代理未生效，可能是你的代理软件没有自动设置系统代理，此时请手动配置代理地址。": [
+    "Uses the system proxy automatically. Enter the proxy address manually if your proxy software does not configure the system proxy.",
+    "システムプロキシを自動で使用します。プロキシソフトがシステム設定を行わない場合は、アドレスを手動で指定してください。"
+  ],
+  "代理地址，例如：“http://127.0.0.1:7890”": [
+    "Proxy address, e.g. http://127.0.0.1:7890",
+    "プロキシアドレス（例 http://127.0.0.1:7890）"
+  ],
+  "代理地址": ["Proxy address", "プロキシアドレス"],
+  "代理地址格式不正确，示例：“http://127.0.0.1:7890”": [
+    "Enter a valid proxy address, such as http://127.0.0.1:7890.",
+    "有効なプロキシアドレスを入力してください（例 http://127.0.0.1:7890）。"
+  ],
+  "代理": ["Proxy", "プロキシ"],
+  "语言": ["Language", "言語"],
+  "请输入 x.com 或 twitter.com 的作者主页链接，或输入 @用户名。": [
+    "Enter an x.com or twitter.com profile URL, or an @username.",
+    "x.com または twitter.com のプロフィール URL、もしくは @ユーザー名を入力してください。"
+  ],
+  "作者查询失败，请稍后重试。": [
+    "Could not look up the author. Try again later.",
+    "投稿者を検索できませんでした。しばらくしてから再試行してください。"
+  ],
+  "作者主页链接或用户名": [
+    "Author profile URL or username",
+    "投稿者のプロフィール URL またはユーザー名"
+  ],
+  "输入 x.com 或 twitter.com 作者主页链接": [
+    "Enter an x.com or twitter.com profile URL",
+    "x.com または twitter.com のプロフィール URL を入力"
+  ],
+  "请先登录 X，再查询作者": [
+    "Sign in to X to look up an author",
+    "投稿者を検索するには X にログインしてください"
+  ],
+  "查询作者": ["Find author", "投稿者を検索"],
+  "加载用户信息中": ["Loading profile…", "プロフィールを読み込み中…"],
+  "搜索历史": ["Search history", "検索履歴"],
+  "搜索": ["Search", "検索"],
+  "清空": ["Clear", "消去"],
+  "搜索用户": ["Find an author", "投稿者を検索"],
+  "未知用户": ["Unknown user", "不明なユーザー"],
+  "用户信息加载完成，当前搜索用户： {1}": [
+    "Profile loaded for {1}.",
+    "{1} のプロフィールを読み込みました。"
+  ],
+  "跳转到作者主页": ["Open author profile", "投稿者のプロフィールを開く"],
+  "用户信息": ["Author profile", "投稿者プロフィール"],
+  "扫描设置": ["Scan settings", "スキャン設定"],
+  "内容预览": ["Content preview", "コンテンツのプレビュー"],
+  "下载管理": ["Download Manager", "ダウンロード管理"],
+  "下载历史": ["Download History", "ダウンロード履歴"],
+  "下载中": ["Downloading", "ダウンロード中"],
+  "暂无下载任务": ["No downloads yet", "ダウンロードはありません"],
+  "错误": ["Errors", "エラー"],
+  "暂无失败任务": ["No failed downloads", "失敗したダウンロードはありません"],
+  "图片": ["Images", "画像"],
+  "视频": ["Videos", "動画"],
+  "动图": ["Animations", "アニメーション"],
+  "进行中": ["In progress", "進行中"],
+  "已完成": ["Completed", "完了"],
+  "部分完成": ["Partially completed", "一部完了"],
+  "失败": ["Failed", "失敗"],
+  "已取消": ["Cancelled", "キャンセル済み"],
+  "已中断": ["Interrupted", "中断"],
+  "等待结果": ["Waiting", "待機中"],
+  "已保存": ["Saved", "保存済み"],
+  "已跳过": ["Skipped", "スキップ済み"],
+  "{1} 字节": ["{1} bytes", "{1} バイト"],
+  "未知作者": ["Unknown author", "不明な投稿者"],
+  "至": ["to", "～"],
+  "（{1} 个日期未知）": [" ({1} with unknown dates)", "（日付不明 {1} 件）"],
+  "未知": ["Unknown", "不明"],
+  "暂无": ["None yet", "まだありません"],
+  "已保存媒体的发帖日期": [
+    "Post dates of saved media",
+    "保存したメディアの投稿日"
+  ],
+  "上一页": ["Previous", "前へ"],
+  "第 {1} 页": ["Page {1}", "{1} ページ"],
+  "下一页": ["Next", "次へ"],
+  "全部跳过": ["All skipped", "すべてスキップ"],
+  "跳过": ["Skipped", "スキップ"],
+  "取消": ["Cancel", "キャンセル"],
+  "中断": ["Interrupted", "中断"],
+  "动图回退": ["Animation fallback", "MP4 に切り替え"],
+  "保存 {1} / {2} 个": ["Saved {1} / {2}", "{1} / {2} 件保存"],
+  "所选类型 {1}": ["Selected types: {1}", "選択した種類 {1}"],
+  "定位文件": ["Show file in Explorer", "エクスプローラーで表示"],
+  "打开保存目录": ["Open save folder", "保存先を開く"],
+  "文件已移动或删除": [
+    "The file was moved or deleted.",
+    "ファイルが移動または削除されました。"
+  ],
+  "保存目录已移动或删除": [
+    "The save folder was moved or deleted.",
+    "保存先が移動または削除されました。"
+  ],
+  "无法定位文件": [
+    "Could not locate the file.",
+    "ファイルが見つかりませんでした。"
+  ],
+  "无法打开保存目录": [
+    "Could not open the save folder.",
+    "保存先を開けませんでした。"
+  ],
+  "{1} · 帖子 {2}": ["{1} · Post {2}", "{1} · ポスト {2}"],
+  "下载时间": ["Download time", "ダウンロード日時"],
+  "结束": ["Finished", "終了"],
+  "保存目录": ["Save folder", "保存先"],
+  "未选择保存目录": ["No save folder selected", "保存先が選択されていません"],
+  "逐文件结果": ["File results", "ファイルごとの結果"],
+  "正在读取文件结果…": ["Loading file results…", "ファイルの結果を読み込み中…"],
+  "无法读取文件结果": [
+    "Could not load file results",
+    "ファイルの結果を読み込めませんでした"
+  ],
+  "重试": ["Retry", "再試行"],
+  "暂无文件结果": ["No file results", "ファイルの結果はありません"],
+  "文件结果分页": ["File results pagination", "ファイル結果のページ送り"],
+  "已删除 {1} 条历史记录": [
+    "Deleted {1} history entries",
+    "履歴を {1} 件削除しました"
+  ],
+  "所选记录已移除": [
+    "The selected entries were removed",
+    "選択した履歴を削除しました"
+  ],
+  "无法删除下载历史：{1}": [
+    "Could not delete download history: {1}",
+    "ダウンロード履歴を削除できませんでした。{1}"
+  ],
+  "全选当前页": ["Select this page", "このページをすべて選択"],
+  "已选 {1} 条": ["{1} selected", "{1} 件選択中"],
+  "删除所选": ["Delete selected", "選択項目を削除"],
+  "刷新": ["Refresh", "更新"],
+  "正在读取下载历史…": [
+    "Loading download history…",
+    "ダウンロード履歴を読み込み中…"
+  ],
+  "无法读取下载历史": [
+    "Could not load download history",
+    "ダウンロード履歴を読み込めませんでした"
+  ],
+  "选择 {1} 的下载记录": [
+    "Select download record for {1}",
+    "{1} のダウンロード履歴を選択"
+  ],
+  "任务进行中，结束后可删除": [
+    "Wait until the download finishes to delete it.",
+    "ダウンロード終了後に削除できます。"
+  ],
+  "详情": ["Details", "詳細"],
+  "查看 {1} 的下载详情": [
+    "View download details for {1}",
+    "{1} のダウンロード詳細を表示"
+  ],
+  "下载任务": ["Downloads", "ダウンロード"],
+  "暂无下载历史": ["No download history", "ダウンロード履歴はありません"],
+  "下载历史分页": [
+    "Download history pagination",
+    "ダウンロード履歴のページ送り"
+  ],
+  "删除后无法恢复这些记录。已下载的文件会保留。": [
+    "This permanently removes the selected records and keeps the downloaded files.",
+    "選択した履歴は完全に削除されます。ダウンロードしたファイルは残ります。"
+  ],
+  "删除选中的 {1} 条历史记录？": [
+    "Delete {1} selected history entries?",
+    "選択した履歴を {1} 件削除しますか？"
+  ],
+  "删除": ["Delete", "削除"],
+  "下载历史列表": ["Download history list", "ダウンロード履歴一覧"],
+  "本项目仓库": ["Project repository", "プロジェクトのリポジトリ"],
+  "开源协议": ["Open-source license", "オープンソースライセンス"],
+  "无法打开链接": ["Could not open the link", "リンクを開けませんでした"],
+  "应用启动中，请稍候...": ["Starting TwiGrabber…", "TwiGrabber を起動中…"],
+  "应用启动失败，请尝试重启应用": [
+    "TwiGrabber could not start. Try restarting the app.",
+    "TwiGrabber を起動できませんでした。再起動してください。"
+  ],
+  "未知错误": ["Unknown error", "不明なエラー"],
+  "主页": ["Home", "ホーム"],
+  "设置": ["Settings", "設定"],
+  "关于": ["About", "このアプリについて"],
+  "（当前）": [" (current)", "（現在のページ）"],
+  "切换到{1}{2}": ["Go to {1}{2}", "{1}へ移動{2}"],
+  "页面导航": ["Page navigation", "ページナビゲーション"],
+  "侧边栏": ["Sidebar", "サイドバー"],
+  "可用变量": ["Available variables", "使用できる変数"],
+  "点击复制": ["Click to copy", "クリックしてコピー"],
+  "已复制到剪贴板": ["Copied to clipboard", "クリップボードにコピーしました"],
+  "参数列表：": ["Parameters", "パラメーター"],
+  "（默认：{1}）": [" (default: {1})", "（既定値 {1}）"],
+  "参数格式：%VARIABLE,a=1,b=2%，如 %CONTENT,t=32% 代表推文内容截断 32 字符。": [
+    "Use %VARIABLE,a=1,b=2% for parameters. %CONTENT,t=32% limits post text to 32 characters.",
+    "パラメーターは %VARIABLE,a=1,b=2% の形式です。%CONTENT,t=32% はポスト本文を32文字に切り詰めます。"
+  ],
+  "直接保存到所选目录": [
+    "Save directly to the selected folder",
+    "選択したフォルダーに直接保存"
+  ],
+  "预览": ["Preview", "プレビュー"],
+  "文件夹": ["folder", "フォルダー"],
+  "文件名": ["filename", "ファイル名"],
+  "复制{1}模板示例": [
+    "Copy sample {1} template",
+    "{1}テンプレートの例をコピー"
+  ],
+  "已复制模板示例": [
+    "Sample template copied",
+    "テンプレートの例をコピーしました"
+  ],
+  "无法复制模板示例": [
+    "Could not copy the sample template",
+    "テンプレートの例をコピーできませんでした"
+  ],
+  "打开": ["Open", "開く"],
+  "{1}说明": ["Help for {1}", "{1}の説明"],
+  "请输入内容，支持使用变量": [
+    "Enter a template with optional variables",
+    "テンプレートを入力してください。変数も使用できます"
+  ],
+  "登录验证失败，请重试。": [
+    "Could not verify sign-in. Try again.",
+    "ログインを確認できませんでした。再試行してください。"
+  ],
+  "退出登录失败，请重试。": [
+    "Could not sign out. Try again.",
+    "ログアウトできませんでした。再試行してください。"
+  ],
+  "前往 @{1} 的个人主页": ["Open @{1}'s profile", "@{1} のプロフィールを開く"],
+  "正在验证登录": ["Verifying sign-in", "ログインを確認中"],
+  "已登录": ["Signed in", "ログイン済み"],
+  "未登录": ["Signed out", "未ログイン"],
+  "重新导入 Cookie": ["Re-import cookies", "Cookie を再インポート"],
+  "导入 Cookie": ["Import cookies", "Cookie をインポート"],
+  "重试验证": ["Retry verification", "確認を再試行"],
+  "退出登录": ["Sign out", "ログアウト"],
+  "清除本机凭据": ["Clear saved credentials", "保存した認証情報を消去"],
+  "X 登录": ["X sign-in", "X ログイン"],
+  "在已登录的 x.com 页面按 F12，打开「应用程序 → Cookie → https://x.com」，分别复制以下两项的值。": [
+    "On x.com while signed in, press F12 and open Application → Cookies → https://x.com. Copy the two values below.",
+    "x.com にログインした状態で F12 を押し、Application → Cookies → https://x.com を開いて、次の2つの値をコピーしてください。"
+  ],
+  "请填写 auth_token 的值。": [
+    "Enter the auth_token value.",
+    "auth_token の値を入力してください。"
+  ],
+  "请填写 ct0 的值。": ["Enter the ct0 value.", "ct0 の値を入力してください。"],
+  "导入 X Cookie": ["Import X cookies", "X の Cookie をインポート"],
+  "验证登录": ["Verify sign-in", "ログインを確認"],
+  "直接扫描作者的 Media 时间线，通常更快，可能遗漏较早的媒体。": [
+    "Scans the author's Media timeline. Usually faster, but may miss older media.",
+    "投稿者の Media タイムラインをスキャンします。通常は速く、古いメディアが見つからない場合があります。"
+  ],
+  "从作者的 Posts 时间线查找附件，可能找到更早的媒体，扫描通常较慢。": [
+    "Scans attachments in the author's Posts timeline. May find older media and usually takes longer.",
+    "投稿者の Posts タイムラインから添付メディアを探します。古いメディアも見つかる場合があり、通常は時間がかかります。"
+  ],
+  "扫描当前登录账号的 Bookmarks，按原帖的发帖日期和媒体类型筛选。": [
+    "Scans Bookmarks from the signed-in account. Filter by original post date and media type.",
+    "ログイン中のアカウントの Bookmarks をスキャンします。元の投稿日とメディアの種類で絞り込めます。"
+  ],
+  "扫描当前登录账号的 Likes，按原帖的发帖日期和媒体类型筛选。": [
+    "Scans Likes from the signed-in account. Filter by original post date and media type.",
+    "ログイン中のアカウントの Likes をスキャンします。元の投稿日とメディアの種類で絞り込めます。"
+  ],
+  "扫描来源": ["Scan source", "スキャン元"],
+  "{1} 来源说明": ["Help for the {1} source", "{1} の説明"],
+  "重新扫描 {1}": ["Rescan {1}", "{1} を再スキャン"],
+  "扫描 {1}": ["Scan {1}", "{1} をスキャン"],
+  "停止扫描": ["Stop scan", "スキャンを停止"],
+  "请先登录 X": ["Sign in to X first", "先に X にログインしてください"],
+  "正在扫描，已找到 {1} 个媒体。": [
+    "Scanning. Found {1} media items.",
+    "スキャン中。メディアが {1} 件見つかりました。"
+  ],
+  "已停止，已找到 {1} 个媒体。": [
+    "Scan stopped. Found {1} media items.",
+    "スキャンを停止しました。メディアが {1} 件見つかりました。"
+  ],
+  "已找到 {1} 个媒体。": [
+    "Found {1} media items.",
+    "メディアが {1} 件見つかりました。"
+  ],
+  "已读取的发帖日期 {1} 至 {2}。": [
+    "Scanned post dates: {1} to {2}.",
+    "スキャンした投稿日は {1} ～ {2} です。"
+  ],
+  "扫描来源为 {1}。": ["Source: {1}.", "スキャン元は {1} です。"],
+  "扫描失败": ["Scan failed", "スキャンに失敗しました"],
+  "扫描中断，已保留当前结果。": [
+    "The scan was interrupted. Results so far were kept.",
+    "スキャンが中断されました。取得済みの結果は保持されています。"
+  ],
+  "媒体扫描": ["Media scan", "メディアスキャン"],
+  "下载图片": ["Download image", "画像をダウンロード"],
+  "下载视频": ["Download video", "動画をダウンロード"],
+  "下载 GIF（视频）": ["Download animation", "アニメーションをダウンロード"],
+  "媒体缩略图": ["Media thumbnail", "メディアのサムネイル"],
+  "打开帖子": ["Open post", "ポストを開く"],
+  "已添加到下载队列": [
+    "Added to the download queue",
+    "ダウンロードキューに追加しました"
+  ],
+  "已跳过同名文件": [
+    "Skipped an existing file",
+    "同名のファイルをスキップしました"
+  ],
+  "创建下载任务失败：{1}": [
+    "Could not create the download: {1}",
+    "ダウンロードを作成できませんでした。{1}"
+  ],
+  "推文资源操作": ["Post media actions", "ポストのメディア操作"],
+  "已提交 {1} 个媒体，可在「下载 → 下载管理」查看进度": [
+    "Queued {1} media items. Check progress in Downloads → Download Manager.",
+    "メディアを {1} 件追加しました。ダウンロード → ダウンロード管理で進捗を確認できます。"
+  ],
+  "筛选媒体": ["Filter media", "メディアを絞り込む"],
+  "{1} 个媒体暂无可用的下载链接。": [
+    "{1} media items have no available download link.",
+    "メディア {1} 件に有効なダウンロードリンクがありません。"
+  ],
+  "发帖年月": ["Post year and month", "投稿年月"],
+  "收起": ["Collapse", "折りたたむ"],
+  "展开": ["Expand", "展開"],
+  "{1} {2} 年月份": ["{1} months in {2}", "{2} 年の月を{1}"],
+  "{1} 年": ["{1}", "{1} 年"],
+  "{1} 月": ["Month {1}", "{1} 月"],
+  "发帖日期未知": ["Unknown post date", "投稿日不明"],
+  "媒体类型": ["Media type", "メディアの種類"],
+  "首个文件预览 · {1}": [
+    "First file preview · {1}",
+    "最初のファイルのプレビュー · {1}"
+  ],
+  "已选择 {1} 个媒体": ["{1} media items selected", "メディアを {1} 件選択中"],
+  "开始下载": ["Start download", "ダウンロード開始"],
+  "筛选结果预览": ["Filtered results preview", "絞り込み結果のプレビュー"],
+  "下载任务状态": ["Download status", "ダウンロード状態"],
+  "🟡等待中": ["🟡 Waiting", "🟡 待機中"],
+  "▶︎下载中": ["▶︎ Downloading", "▶︎ ダウンロード中"],
+  "正在转换 GIF": ["Converting to GIF", "GIF に変換中"],
+  "未知原因": ["Unknown reason", "不明な理由"],
+  "❌️下载错误：{1}": ["❌ Download failed: {1}", "❌ ダウンロード失敗。{1}"],
+  "⏸︎已暂停": ["⏸︎ Paused", "⏸︎ 一時停止中"],
+  "✅︎已完成": ["✅︎ Completed", "✅︎ 完了"],
+  "未知状态": ["Unknown status", "不明な状態"],
+  "重新下载": ["Download again", "再ダウンロード"],
+  "已开始重新下载该任务": ["Download restarted", "ダウンロードを再開しました"],
+  "无法重新下载文件": [
+    "Could not download the file again",
+    "ファイルを再ダウンロードできませんでした"
+  ],
+  "暂停": ["Pause", "一時停止"],
+  "继续": ["Resume", "再開"],
+  "确认删除该任务？\n已下载的文件不会被删除。": [
+    "Delete this task?\nDownloaded files will be kept.",
+    "このタスクを削除しますか？\nダウンロード済みのファイルは残ります。"
+  ],
+  "删除任务": ["Delete task", "タスクを削除"],
+  "打开推文页": ["Open original post", "元のポストを開く"],
+  "跳转到 {1} 的主页": ["Open {1}'s profile", "{1} のプロフィールを開く"],
+  "确认要删除所有任务？\n已下载的文件不会被删除。": [
+    "Delete all tasks?\nDownloaded files will be kept.",
+    "すべてのタスクを削除しますか？\nダウンロード済みのファイルは残ります。"
+  ],
+  "确认": ["Confirm", "確認"],
+  "警告": ["Warning", "警告"],
+  "确认要重新下载全部任务？": [
+    "Download all tasks again?",
+    "すべてのタスクを再ダウンロードしますか？"
+  ],
+  "全部开始": ["Start all", "すべて開始"],
+  "全部暂停": ["Pause all", "すべて一時停止"],
+  "全部重下": ["Retry all", "すべて再試行"],
+  "全部删除": ["Delete all", "すべて削除"],
+  "批量操作": ["Bulk actions", "一括操作"],
+  "共 {1} 个任务创建中": [
+    "Preparing {1} download tasks",
+    "ダウンロードタスク {1} 件を準備中"
+  ],
+  "{1} · {2} 个": ["{1} · {2} items", "{1} · {2} 件"],
+  "已发送：{1}": ["Queued: {1}", "追加済み {1} 件"],
+  "启用跳过相同文件时，已有同名文件的项目会跳过。": [
+    "When skipping duplicates is enabled, files with existing names are skipped.",
+    "同名ファイルのスキップを有効にすると、既存の同名ファイルをスキップします。"
+  ],
+  "推文 ID": ["Post ID", "ポスト ID"],
+  "推文发布日期（YY-MM-DD）": ["Post date (YY-MM-DD)", "投稿日（YY-MM-DD）"],
+  "用户 ID": ["User ID", "ユーザー ID"],
+  "用户昵称": ["Display name", "表示名"],
+  "用户名": ["Username", "ユーザー名"],
+  "资源 ID": ["Media ID", "メディア ID"],
+  "资源宽度": ["Media width", "メディアの幅"],
+  "资源高度": ["Media height", "メディアの高さ"],
+  "原帖附件序号（从 0 开始）": [
+    "Attachment index (starts at 0)",
+    "添付メディアの番号（0 から開始）"
+  ],
+  "推文内容": ["Post text", "ポスト本文"],
+  "截断长度": ["Maximum length", "最大文字数"],
+  "扩展名": ["File extension", "拡張子"],
+  "推文标签": ["Post hashtags", "ポストのハッシュタグ"],
+  "这是用户昵称": ["Sample display name", "表示名の例"],
+  "这里是推文内容,这里是推文内容，这里是推文内容，这里是推文内容，这里是推文内容，这里是推文内容。": [
+    "This is sample text from a post.",
+    "これはポスト本文の例です。"
+  ],
+  "标签1": ["tag1", "タグ1"],
+  "标签2": ["tag2", "タグ2"],
+  "无法准备便携数据目录：{1}": [
+    "Could not prepare the portable data folder: {1}",
+    "ポータブルデータフォルダーを準備できませんでした。{1}"
+  ],
+  "启动 Aria 失败 ": ["Could not start aria2", "aria2 を起動できませんでした"],
+  "下载历史写入失败": [
+    "Could not write download history",
+    "ダウンロード履歴に書き込めませんでした"
+  ],
+  "任务下载完成": ["Download completed", "ダウンロードが完了しました"],
+  "任务下载失败": ["Download failed", "ダウンロードに失敗しました"],
+  "文件已保存，下载历史待恢复": [
+    "File saved. Download history will recover on restart.",
+    "ファイルを保存しました。ダウンロード履歴は再起動時に復元されます。"
+  ],
+  "已跳过 {1} 个同名文件": [
+    "Skipped {1} files with existing names",
+    "同名ファイルを {1} 件スキップしました"
+  ],
+  "{1} 个文件无法准备下载，请查看下载历史": [
+    "Could not prepare {1} files. Check Download History.",
+    "ファイルを {1} 件準備できませんでした。ダウンロード履歴を確認してください。"
+  ],
+  "创建下载任务失败": [
+    "Could not create download task",
+    "ダウンロードタスクを作成できませんでした"
+  ],
+  "用户取消下载": [
+    "Download cancelled by the user",
+    "ユーザーがダウンロードをキャンセルしました"
+  ],
+  "找不到旧的下载任务": [
+    "Could not find the previous download task",
+    "以前のダウンロードタスクが見つかりません"
+  ],
+  "用户取消创建下载队列": [
+    "Queue preparation cancelled by the user",
+    "ユーザーがキューの準備をキャンセルしました"
+  ],
+  "创建队列时中断，文件未入队": [
+    "Queue preparation was interrupted before the file was queued",
+    "準備が中断され、ファイルはキューに追加されませんでした"
+  ],
+  "无法将任务提交到下载引擎": [
+    "Could not submit the task to the download engine",
+    "ダウンロードエンジンにタスクを送信できませんでした"
+  ],
+  "下载引擎拒绝入队": [
+    "The download engine rejected the task",
+    "ダウンロードエンジンがタスクを拒否しました"
+  ],
+  "下载任务未能入队": [
+    "Could not queue the download",
+    "ダウンロードをキューに追加できませんでした"
+  ],
+  "下载引擎已移除任务": [
+    "The download engine removed the task",
+    "ダウンロードエンジンがタスクを取り除きました"
+  ],
+  "下载引擎错误（代码 {1}）": [
+    "Download engine error (code {1})",
+    "ダウンロードエンジンのエラー（コード {1}）"
+  ],
+  "下载引擎报告任务失败": [
+    "The download engine reported a failure",
+    "ダウンロードエンジンから失敗が報告されました"
+  ],
+  "所有可用媒体地址均无法下载（错误代码 3）": [
+    "All available media URLs failed (error 3)",
+    "利用可能なすべてのメディア URL で失敗しました（エラー 3）"
+  ],
+  "下载引擎未能提交备用媒体地址": [
+    "The download engine could not queue the alternate URL",
+    "ダウンロードエンジンが代替 URL をキューに追加できませんでした"
+  ],
+  "同名文件已存在": [
+    "A file with the same name already exists",
+    "同名のファイルがすでに存在します"
+  ],
+  "连续 {1} 页没有新结果，后续页面可能还有结果。": [
+    "No new results across {1} pages. Later pages may contain more results.",
+    "{1} ページ連続で新しい結果がありません。後続のページに結果がある可能性があります。"
+  ],
+  "缺少待扫描作者": [
+    "Select an author to scan",
+    "スキャンする投稿者を選択してください"
+  ],
+  "扫描请求失败，请稍后重试。": [
+    "The scan request failed. Try again later.",
+    "スキャンのリクエストに失敗しました。しばらくしてから再試行してください。"
+  ],
+  "Cookie 格式错误。请分别填写 auth_token 和 ct0 的值。": [
+    "Invalid cookie format. Enter auth_token and ct0 separately.",
+    "Cookie の形式が無効です。auth_token と ct0 を個別に入力してください。"
+  ],
+  "Cookie 无效或已失效，请重新导入。": [
+    "The cookies are invalid or expired. Import them again.",
+    "Cookie が無効か、有効期限が切れています。再インポートしてください。"
+  ],
+  "请先导入 Cookie 并验证登录。": [
+    "Import cookies and verify sign-in first.",
+    "先に Cookie をインポートしてログインを確認してください。"
+  ],
+  "无法连接 X，请检查网络或代理设置后重试。": [
+    "Could not connect to X. Check the network or proxy settings and try again.",
+    "X に接続できませんでした。ネットワークまたはプロキシの設定を確認して再試行してください。"
+  ],
+  "连接 X 超时，请检查网络或代理设置。": [
+    "The connection to X timed out. Check the network or proxy settings.",
+    "X への接続がタイムアウトしました。ネットワークまたはプロキシの設定を確認してください。"
+  ],
+  "手动代理地址为空或格式无效，请到设置中检查。": [
+    "The manual proxy address is missing or invalid. Check Settings.",
+    "手動プロキシのアドレスが空欄か無効です。設定を確認してください。"
+  ],
+  "无法读写本机登录数据，请检查应用数据目录的权限。": [
+    "Could not read or write sign-in data. Check the app data folder permissions.",
+    "ログイン情報を読み書きできませんでした。アプリのデータフォルダーの権限を確認してください。"
+  ],
+  "这是受保护的作者，当前账号无权查看其内容。": [
+    "The signed-in account cannot view this protected profile.",
+    "ログイン中のアカウントでは、この非公開プロフィールを表示できません。"
+  ],
+  "找不到这位作者，或该账号已不可用。": [
+    "The author could not be found or the account is unavailable.",
+    "投稿者が見つからないか、アカウントを利用できません。"
+  ],
+  "X 暂时限制了请求次数，请稍后重试。": [
+    "X has temporarily rate-limited requests. Try again later.",
+    "X がリクエストの回数を一時的に制限しています。しばらくしてから再試行してください。"
+  ],
+  "X 请求失败。": [
+    "The request to X failed.",
+    "X へのリクエストに失敗しました。"
+  ],
+  "已收到 X 的响应，但应用无法读取所需数据。": [
+    "The app could not read the required data from X's response.",
+    "X の応答から必要なデータを読み取れませんでした。"
+  ],
+  "登录状态已变化，请重新查询。": [
+    "Sign-in status changed. Run the search again.",
+    "ログイン状態が変わりました。再検索してください。"
+  ],
+  "系统代理": ["system proxy", "システムプロキシ"],
+  "手动代理": ["manual proxy", "手動プロキシ"],
+  "直连": ["direct connection", "直接接続"],
+  "代理要求身份验证。": [
+    "The proxy requires authentication.",
+    "プロキシの認証が必要です。"
+  ],
+  "X 请求被拒绝。": ["X denied the request.", "X がリクエストを拒否しました。"],
+  "X 接口目前不可用。": [
+    "The X endpoint is currently unavailable.",
+    "X のサービスを現在利用できません。"
+  ],
+  "X 或代理网关暂时不可用。": [
+    "X or the proxy gateway is temporarily unavailable.",
+    "X またはプロキシゲートウェイを一時的に利用できません。"
+  ],
+  "{1}（{2}{3}）": ["{1} ({2}{3})", "{1}（{2}{3}）"],
+  "图片没有下载链接": [
+    "The image has no download link",
+    "画像のダウンロードリンクがありません"
+  ],
+  "视频没有可直接下载的 MP4 版本": [
+    "No downloadable MP4 is available for the video",
+    "直接ダウンロード可能な MP4 がありません"
+  ],
+  "GIF 没有下载链接": [
+    "The animation has no download link",
+    "アニメーションのダウンロードリンクがありません"
+  ],
+  "无法获取该媒体类型的下载链接 {1}": [
+    "Could not get a download link for this media type: {1}",
+    "このメディアの種類のダウンロードリンクを取得できませんでした。{1}"
+  ],
+  "Aria2 在启动时退出": [
+    "aria2 exited during startup",
+    "aria2 が起動中に終了しました"
+  ],
+  "Aria2 调用 {1} 失败：{2}": [
+    "aria2 call {1} failed: {2}",
+    "aria2 の呼び出し {1} に失敗しました。{2}"
+  ],
+  "无法写入或读取下载历史：{1}": [
+    "Could not write or read download history: {1}",
+    "ダウンロード履歴を読み書きできませんでした。{1}"
+  ],
+  "无法检查历史数据库：{1}": [
+    "Could not inspect the history database: {1}",
+    "履歴データベースを確認できませんでした。{1}"
+  ],
+  "无法读取旧版下载历史，请先关闭旧版程序：{1}": [
+    "Could not read the previous download history. Close the older app first: {1}",
+    "旧版のダウンロード履歴を読み込めませんでした。先に旧版のアプリを閉じてください。{1}"
+  ],
+  "无法打开旧版下载历史的锁文件：{1}": [
+    "Could not open the previous history lock file: {1}",
+    "旧版の履歴のロックファイルを開けませんでした。{1}"
+  ],
+  "无法清理上次迁移的临时文件：{1}": [
+    "Could not clean up the previous migration's temporary file: {1}",
+    "前回の移行時の一時ファイルを削除できませんでした。{1}"
+  ],
+  "下载历史目录包含无法识别的字符": [
+    "The download history path contains unrecognized characters",
+    "ダウンロード履歴のパスに認識できない文字が含まれています"
+  ],
+  "无法保存迁移后的下载历史：{1}": [
+    "Could not save the migrated download history: {1}",
+    "移行したダウンロード履歴を保存できませんでした。{1}"
+  ],
+  "下载历史由较新的应用版本创建": [
+    "Download history was created by a newer app version",
+    "ダウンロード履歴は新しいバージョンのアプリで作成されています"
+  ],
+  "无法创建下载历史目录 {1}：{2}": [
+    "Could not create the download history folder {1}: {2}",
+    "ダウンロード履歴フォルダー {1} を作成できませんでした。{2}"
+  ],
+  "无法写入下载历史目录 {1}：{2}": [
+    "Could not write to the download history folder {1}: {2}",
+    "ダウンロード履歴フォルダー {1} に書き込めませんでした。{2}"
+  ],
+  "无法锁定下载历史，请检查是否已打开另一个窗口：{1}": [
+    "Could not lock download history. Check whether another window is open: {1}",
+    "ダウンロード履歴をロックできませんでした。別のウィンドウが開いていないか確認してください。{1}"
+  ],
+  "应用关闭前下载未完成": [
+    "Download was incomplete when the app closed",
+    "アプリの終了時にダウンロードが完了していませんでした"
+  ],
+  "无法锁定下载历史": [
+    "Could not lock download history",
+    "ダウンロード履歴をロックできませんでした"
+  ],
+  "无法定位应用数据目录：{1}": [
+    "Could not locate the app data folder: {1}",
+    "アプリのデータフォルダーが見つかりませんでした。{1}"
+  ],
+  "文件大小超出下载历史支持的范围": [
+    "The file exceeds the size supported by download history",
+    "ファイルのサイズがダウンロード履歴で扱える上限を超えています"
+  ],
+  "文件必须保存在便携下载目录内": [
+    "Files must be saved in the portable downloads folder",
+    "ファイルはポータブル版の downloads フォルダーに保存してください"
+  ],
+  "临时文件必须保存在便携下载目录内": [
+    "Temporary files must be saved in the portable downloads folder",
+    "一時ファイルはポータブル版の downloads フォルダーに保存してください"
+  ],
+  "GIF 转换失败": ["GIF conversion failed", "GIF 変換に失敗しました"],
+  "选中的历史包含进行中的任务，请等待任务结束后再删除。": [
+    "Selected history includes active downloads. Wait for them to finish before deleting.",
+    "選択した履歴に進行中のダウンロードが含まれています。終了後に削除してください。"
+  ],
+  "下载任务至少需要一个文件": [
+    "A download task requires at least one file",
+    "ダウンロードタスクにはファイルが1件以上必要です"
+  ],
+  "下载模板生成了无效的 Windows 文件名或文件夹名": [
+    "The template produced an invalid Windows filename or folder name",
+    "テンプレートから生成されたファイル名またはフォルダー名は Windows で使用できません"
+  ],
+  "请先选择保存目录": [
+    "Choose a save folder first",
+    "先に保存先を選択してください"
+  ],
+  "无法打开保存目录：{1}": [
+    "Could not open the save folder: {1}",
+    "保存先を開けませんでした。{1}"
+  ],
+  "无法打开便携下载目录：{1}": [
+    "Could not open the portable downloads folder: {1}",
+    "ポータブル版の downloads フォルダーを開けませんでした。{1}"
+  ],
+  "无法定位便携下载目录：{1}": [
+    "Could not locate the portable downloads folder: {1}",
+    "ポータブル版の downloads フォルダーが見つかりませんでした。{1}"
+  ],
+  "下载文件必须保存在 TwiGrabber 的 downloads 目录内": [
+    "Downloads must be saved in TwiGrabber's downloads folder",
+    "ファイルは TwiGrabber の downloads フォルダーに保存してください"
+  ],
+  "无法创建下载文件夹：{1}": [
+    "Could not create the download folder: {1}",
+    "ダウンロードフォルダーを作成できませんでした。{1}"
+  ],
+  "无法打开下载文件夹：{1}": [
+    "Could not open the download folder: {1}",
+    "ダウンロードフォルダーを開けませんでした。{1}"
+  ],
+  "下载文件夹必须位于所选保存目录内": [
+    "The download folder must be inside the selected save folder",
+    "ダウンロードフォルダーは選択した保存先の中に作成してください"
+  ],
+  "下载任务编号无效": [
+    "Invalid download task ID",
+    "ダウンロードタスク ID が無効です"
+  ],
+  "无法为下载引擎选择本机端口：{1}": [
+    "Could not select a local port for the download engine: {1}",
+    "ダウンロードエンジン用のローカルポートを選択できませんでした。{1}"
+  ],
+  "动图下载的输出文件名无效": [
+    "Invalid output filename for the animation",
+    "アニメーションの出力ファイル名が無効です"
+  ],
+  "GIF 转换失败，已保留原 MP4（{1}）": [
+    "GIF conversion failed. Kept the original MP4 ({1}).",
+    "GIF 変換に失敗したため、元の MP4 を保存しました（{1}）。"
+  ],
+  "找不到随应用提供的 FFmpeg": [
+    "The bundled FFmpeg could not be found",
+    "同梱の FFmpeg が見つかりませんでした"
+  ],
+  "无法启动或运行 FFmpeg": [
+    "Could not start or run FFmpeg",
+    "FFmpeg を起動または実行できませんでした"
+  ],
+  "FFmpeg 未能生成可用的 GIF": [
+    "FFmpeg did not produce a usable GIF",
+    "FFmpeg が有効な GIF を生成できませんでした"
+  ],
+  "无法打开临时文件：{1}": [
+    "Could not open the temporary file: {1}",
+    "一時ファイルを開けませんでした。{1}"
+  ],
+  "临时文件为空或不可用": [
+    "The temporary file is empty or unavailable",
+    "一時ファイルが空か、利用できません"
+  ],
+  "无法保存下载文件：{1}": [
+    "Could not save the downloaded file: {1}",
+    "ダウンロードしたファイルを保存できませんでした。{1}"
+  ],
+  "同名文件过多，无法为下载分配文件名": [
+    "Too many matching filenames to name the download",
+    "同名ファイルが多すぎるため、ダウンロードにファイル名を割り当てられません"
+  ],
+  "无法清理临时下载文件：{1}": [
+    "Could not remove the temporary download file: {1}",
+    "ダウンロードの一時ファイルを削除できませんでした。{1}"
+  ],
+  "无法定位 TwiGrabber 程序。": [
+    "Could not locate the TwiGrabber executable.",
+    "TwiGrabber の実行ファイルが見つかりませんでした。"
+  ],
+  "无法定位 TwiGrabber 目录。": [
+    "Could not locate the TwiGrabber folder.",
+    "TwiGrabber のフォルダーが見つかりませんでした。"
+  ],
+  "无法准备 TwiGrabber 便携目录，请确认目录可写且只有一个实例正在运行。": [
+    "Could not prepare the portable TwiGrabber folder. Make sure the folder is writable and only one instance is running.",
+    "TwiGrabber のポータブルフォルダーを準備できませんでした。フォルダーに書き込めることと、アプリが 1 つだけ起動していることを確認してください。"
+  ],
+  "无法启动 TwiGrabber。": [
+    "Could not start TwiGrabber.",
+    "TwiGrabber を起動できませんでした。"
+  ],
+  "无法完全清理缓存，下次启动会重试。": [
+    "The cache could not be cleared completely. TwiGrabber will try again at the next launch.",
+    "キャッシュを完全に消去できませんでした。次回の起動時に再試行します。"
+  ]
+}

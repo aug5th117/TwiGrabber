@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "TwiGrabber",
+  "mainBinaryName": "TwiGrabber",
+  "version": "../package.json",
+  "identifier": "io.github.aug5th117.twigrabber",
+  "build": {
+    "beforeDevCommand": "pnpm run prepare:aria2 && pnpm run prepare:ffmpeg && pnpm dev",
+    "beforeBuildCommand": "pnpm run prepare:aria2 && pnpm run prepare:ffmpeg && pnpm build",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "fullscreen": false,
+        "resizable": true,
+        "title": "TwiGrabber",
+        "width": 1280,
+        "height": 920,
+        "minWidth": 800,
+        "minHeight": 600,
+        "decorations": true,
+        "useHttpsScheme": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "externalBin": ["binaries/aria2c", "binaries/ffmpeg"],
+    "resources": {
+      "../LICENSE": "licenses/TwiGrabber-LICENSE.txt",
+      "binaries/aria2-licenses/COPYING": "licenses/aria2/COPYING",
+      "binaries/aria2-licenses/AUTHORS": "licenses/aria2/AUTHORS",
+      "binaries/aria2-licenses/LICENSE.OpenSSL": "licenses/aria2/LICENSE.OpenSSL",
+      "../docs/aria2-notice.txt": "licenses/aria2/NOTICE.txt",
+      "binaries/ffmpeg-LICENSE.txt": "licenses/FFmpeg-LICENSE.txt",
+      "../docs/ffmpeg-notice.txt": "licenses/FFmpeg-NOTICE.txt",
+      "../docs/twitter-bird-license.txt": "licenses/Twitter-Bird-LICENSE.txt"
+    }
+  }
+}

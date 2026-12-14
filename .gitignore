@@ -1,0 +1,64 @@
+# pnpm, Vite and TypeScript
+node_modules/
+.pnpm-store/
+/.vite/
+/dist/
+/dist-ssr/
+*.tsbuildinfo
+
+# Cargo, Tauri and local Windows release output
+/target/
+/TwiGrabber*.zip
+/TwiGrabber*.exe
+/TwiGrabber*.msi
+
+# Sidecars and notices restored from pinned upstream releases
+/src-tauri/binaries/aria2c-x86_64-pc-windows-msvc.exe
+/src-tauri/binaries/aria2-licenses/
+/src-tauri/binaries/ffmpeg-x86_64-pc-windows-msvc.exe
+/src-tauri/binaries/ffmpeg-LICENSE.txt
+
+# Local environment, portable storage and copies of runtime files
+.env
+.env.*
+!.env.example
+*.local
+app-state.json
+x-session.dpapi
+download-history.sqlite3*
+/.instance.lock
+/.runtime-cache-owner
+/settings.json
+/data/
+/downloads/
+
+# Local development documentation
+/dev-log/
+/docs/development-plan.md
+/docs/requirements.md
+
+# Logs, downloads in progress and local HTTP scratch files
+logs/
+*.log
+*.log.[0-9]*
+*-debug.log*
+yarn-error.log*
+*.aria2
+*.tmp
+/http/
+
+# Generated Husky scripts; custom hooks remain available to Git
+/.husky/_/
+
+# Editor and operating system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

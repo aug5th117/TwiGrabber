@@ -1,0 +1,17 @@
+aria2 1.37.0 Windows x64, official unmodified binary
+Copyright (C) 2006, 2019 Tatsuhiro Tsujikawa
+
+License: GNU General Public License, version 2 or later.
+See COPYING, AUTHORS, and LICENSE.OpenSSL from the upstream Windows archive.
+
+Windows build:
+https://github.com/aria2/aria2/releases/download/release-1.37.0/aria2-1.37.0-win-64bit-build1.zip
+
+Upstream source distribution:
+https://github.com/aria2/aria2/releases/download/release-1.37.0/aria2-1.37.0.tar.xz
+
+Windows build recipe and dependency versions:
+https://github.com/aria2/aria2/blob/release-1.37.0/Dockerfile.mingw
+
+When redistributing a bundle, make complete corresponding source for the
+bundled build available with the binary as required by COPYING.
